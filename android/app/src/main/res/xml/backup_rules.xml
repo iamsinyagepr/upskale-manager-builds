@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Android 11 and below (android:fullBackupContent). Not referenced from the
+  manifest yet: switched on with MANAGER_HARDENED_STORAGE (MANAGER_APP_REPORT.md
+  M-S05). Credentials are kept out of backups: flutter_secure_storage's file
+  is encrypted with a Keystore key that never leaves the device, so a restored
+  copy couldn't be read anyway. The plain preferences (the pre-hardening
+  session, the offline code cache) are excluded too. The queue of unsent
+  sales (onln_sync.db) is kept, so a replaced device can still send them.
+-->
+<full-backup-content>
+    <exclude domain="sharedpref" path="FlutterSecureStorage.xml" />
+    <exclude domain="sharedpref" path="FlutterSharedPreferences.xml" />
+</full-backup-content>

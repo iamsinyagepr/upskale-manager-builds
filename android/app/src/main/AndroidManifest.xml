@@ -1,0 +1,150 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Android 13+ asks before a notification may be shown at all. Without
+         this the permission request in PushController is a no-op and a driver
+         never hears about an offer. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+
+    <!-- Where the driver is, reported only while they are carrying an order.
+         FINE for a position worth showing on a map; COARSE so a device that
+         refuses the precise one still reports something. Deliberately NOT
+         ACCESS_BACKGROUND_LOCATION: a trace of somebody's whole day is a
+         different product with different consent, and the only question this
+         answers stops being asked the moment the order is delivered. -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+
+    <!-- For the in-app pairing QR scanner — see device_qr_scan_screen.dart. -->
+    <uses-permission android:name="android.permission.CAMERA"/>
+
+    <!-- The app installs its own updates, downloaded from Upskale's release
+         bucket: see AppInstaller.kt and lib/core/updates. Without this the
+         install screen never opens. UPDATE_PACKAGES_WITHOUT_USER_ACTION lets
+         Android 12+ skip the prompt once the app installed itself. -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION"/>
+    <application
+        android:label="${appLabel}"
+        android:name="${applicationName}"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:taskAffinity=""
+            android:theme="@style/LaunchTheme"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+            android:hardwareAccelerated="true"
+            android:windowSoftInputMode="adjustResize">
+            <!-- Specifies an Android theme to apply to this Activity as soon as
+                 the Android process has started. This theme is visible to the user
+                 while the Flutter UI initializes. After that, this theme continues
+                 to determine the Window background behind the Flutter UI. -->
+            <meta-data
+              android:name="io.flutter.embedding.android.NormalTheme"
+              android:resource="@style/NormalTheme"
+              />
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <!-- The pairing link a dashboard's QR/copy-link both encode —
+                 see device_pairing_screen.dart and app_links in main.dart. -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <!-- Per flavor (build.gradle.kts): upskalemanager://pair/<code> for a
+                     till's pairing code, upskaledriver://join/<code> for a driver
+                     joining a business. -->
+                <data android:scheme="${pairingScheme}" android:host="${pairingHost}"/>
+            </intent-filter>
+        </activity>
+        <!-- Updates: the installer's answer, reopening after an update, and
+             the device-owner hook that makes tills update with no tap. -->
+        <receiver android:name=".InstallStatusReceiver" android:exported="false"/>
+        <receiver android:name=".UpdatedReceiver" android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name=".UpdateAdminReceiver"
+            android:exported="true"
+            android:permission="android.permission.BIND_DEVICE_ADMIN">
+            <meta-data
+                android:name="android.app.device_admin"
+                android:resource="@xml/device_admin"/>
+            <intent-filter>
+                <action android:name="android.app.action.DEVICE_ADMIN_ENABLED"/>
+            </intent-filter>
+        </receiver>
+
+        <!-- Don't delete the meta-data below.
+             This is used by the Flutter tool to generate GeneratedPluginRegistrant.java -->
+        <meta-data
+            android:name="flutterEmbedding"
+            android:value="2" />
+
+        <!-- The driver's map is a platform view (GoogleMap), and Impeller's
+             Android backend has a confirmed bug compositing platform views on
+             this device (a Unisoc SC9863A / PowerVR GE8322 tablet): the map
+             renders solid black instead of tiles. Skia does not have this
+             bug — with Impeller opted out, google_maps_flutter falls back to
+             its "legacy" (virtual display) platform view path, which draws
+             correctly here. Confirmed by testing both ways on the actual
+             device. If a future Flutter/Impeller release fixes this, this
+             flag can come out. -->
+        <meta-data
+            android:name="io.flutter.embedding.android.EnableImpeller"
+            android:value="false" />
+
+        <!-- The channel a notification drawn BY THE SYSTEM lands on, when the
+             app is closed and Flutter is not running to choose. Named to match
+             the urgent channel PushController creates, so one message does not
+             appear under two entries in Android's notification settings and let
+             somebody mute half of it by accident. -->
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_channel_id"
+            android:value="onln_urgent" />
+
+        <!-- Filled from android/local.properties (gitignored) via the
+             MAPS_API_KEY placeholder in build.gradle.kts. With no key the map
+             renders blank tiles rather than failing loudly, which is why the
+             delivery screen keeps the address and the external-navigation
+             button beside it. Note the key must allow THIS package
+             (za.co.onln.core, and za.co.onln.driver for the driver flavor), not
+             just the customer app's. -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="${MAPS_API_KEY}"/>
+    </application>
+    <!-- Required to query activities that can process text, see:
+         https://developer.android.com/training/package-visibility and
+         https://developer.android.com/reference/android/content/Intent#ACTION_PROCESS_TEXT.
+
+         In particular, this is used by the Flutter engine in io.flutter.plugin.text.ProcessTextPlugin. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.PROCESS_TEXT"/>
+            <data android:mimeType="text/plain"/>
+        </intent>
+
+        <!-- Android 11+ hides installed apps unless they are declared here, and
+             url_launcher's canLaunch returns false for anything it cannot see.
+             Without these the Navigate and Call buttons silently do nothing on
+             a phone that has Google Maps and a dialler on it. -->
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="geo"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.DIAL"/>
+            <data android:scheme="tel"/>
+        </intent>
+    </queries>
+</manifest>

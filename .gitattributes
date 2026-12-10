@@ -1,0 +1,27 @@
+# Text is stored with LF in the repository and checked out with whatever the
+# platform uses. Without this, a commit from Windows rewrites the line ending of
+# every file it touches, and the next person on macOS sees a diff of the whole
+# tree instead of the four lines that changed.
+* text=auto eol=lf
+
+# Windows-only files that genuinely need CRLF.
+*.bat        text eol=crlf
+*.cmd        text eol=crlf
+*.ps1        text eol=crlf
+
+# Binary. Never normalised, never diffed as text.
+*.png        binary
+*.jpg        binary
+*.jpeg       binary
+*.gif        binary
+*.ico        binary
+*.wav        binary
+*.mp3        binary
+*.ttf        binary
+*.otf        binary
+*.jar        binary
+*.keystore   binary
+*.jks        binary
+
+# Generated, and noise in a review.
+pubspec.lock  -diff linguist-generated

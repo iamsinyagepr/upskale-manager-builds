@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- UpdateAdminReceiver asks for no policies: being device owner is only so
+     the app can install its own updates with nobody tapping. -->
+<device-admin>
+    <uses-policies />
+</device-admin>

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "brand": { "name": "Joe's Pizza" },
+  "apps": {
+    "manager": { "enabled": true, "name": "Joe's Till", "applicationId": "com.joespizza.till" },
+    "kitchen": { "enabled": true, "name": "Joe's Kitchen", "applicationId": "com.joespizza.kitchen" },
+    "coordinator": { "enabled": false, "name": "Joe's Orders", "applicationId": "com.joespizza.orders" },
+    "driver": { "enabled": true, "name": "Joe's Riders", "applicationId": "com.joespizza.riders" }
+  },
+  "colors": { "primary": "#E5484D", "iconBackground": "#FFF4E5" },
+  "updates": { "github": "joespizza/joespizza-apps" }
+}

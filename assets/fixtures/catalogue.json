@@ -1,0 +1,1116 @@
+{
+  "_comment": "Hand-built catalogue fixture shaped exactly like the live API. It deliberately covers the six states the imported catalogue has ZERO rows for - required groups, nested follow-up groups, discount strikethrough, featured items, dietary tags, and repeatable options - plus the states real data does exercise: sold-out products, an empty category, missing images, a closed store, and prices from R2,50 to R299,90.",
+  "stores": [
+    {
+      "id": "38a7262c-1111-4a1a-9f01-000000000001",
+      "name": "Chicking Thohoyandou",
+      "slug": "chicking-thohoyandou",
+      "description": "Flame-grilled and fried chicken, burgers and box meals.",
+      "phone": "+27159620100",
+      "logo_url": "",
+      "banner_url": "",
+      "address_line1": "12 Mphephu Drive",
+      "city": "Thohoyandou",
+      "region": "Limpopo",
+      "country": "ZA",
+      "latitude": -22.9459,
+      "longitude": 30.485,
+      "currency": "ZAR",
+      "status": "active",
+      "is_open": true,
+      "opens_at": "09:00",
+      "closes_at": "22:00",
+      "delivery_fee_cents": 1500,
+      "min_order_cents": 5000,
+      "prep_time_minutes": 25,
+      "rating": 0,
+      "rating_count": 0,
+      "markup_rate": 0.135,
+      "markup_type": "percentage",
+      "cuisines": [
+        "chicken",
+        "burgers"
+      ]
+    },
+    {
+      "id": "38a7262c-1111-4a1a-9f01-000000000002",
+      "name": "Mama's Kitchen",
+      "slug": "mamas-kitchen",
+      "description": "Home-style Venda cooking. Pap, vleis and morogo done properly.",
+      "phone": "+27159620200",
+      "logo_url": "",
+      "banner_url": "",
+      "address_line1": "8 Thavhani Street",
+      "city": "Thohoyandou",
+      "region": "Limpopo",
+      "country": "ZA",
+      "latitude": -22.951,
+      "longitude": 30.4801,
+      "currency": "ZAR",
+      "status": "active",
+      "is_open": true,
+      "opens_at": "07:30",
+      "closes_at": "20:00",
+      "delivery_fee_cents": 1200,
+      "min_order_cents": 4000,
+      "prep_time_minutes": 30,
+      "rating": 0,
+      "rating_count": 0,
+      "markup_rate": 0.08,
+      "markup_type": "percentage",
+      "cuisines": [
+        "beef",
+        "home-style"
+      ]
+    },
+    {
+      "id": "38a7262c-1111-4a1a-9f01-000000000003",
+      "name": "Fish King Venda Plaza",
+      "slug": "fish-king-venda-plaza",
+      "description": "Hake and chips, fried to order.",
+      "logo_url": "",
+      "banner_url": "",
+      "city": "Thohoyandou",
+      "region": "Limpopo",
+      "country": "ZA",
+      "currency": "ZAR",
+      "status": "active",
+      "is_open": true,
+      "opens_at": "10:00",
+      "closes_at": "19:00",
+      "delivery_fee_cents": 1800,
+      "min_order_cents": 3000,
+      "prep_time_minutes": 20,
+      "rating": 0,
+      "rating_count": 0,
+      "markup_rate": 0,
+      "markup_type": "percentage",
+      "cuisines": [
+        "seafood"
+      ]
+    },
+    {
+      "id": "38a7262c-1111-4a1a-9f01-000000000004",
+      "name": "Thavhani Coffee Co.",
+      "slug": "thavhani-coffee-co",
+      "description": "Coffee, pastries and breakfast rolls.",
+      "logo_url": "",
+      "banner_url": "",
+      "city": "Thohoyandou",
+      "region": "Limpopo",
+      "country": "ZA",
+      "currency": "ZAR",
+      "status": "active",
+      "is_open": false,
+      "opens_at": "06:30",
+      "closes_at": "16:00",
+      "delivery_fee_cents": 1000,
+      "min_order_cents": 2500,
+      "prep_time_minutes": 15,
+      "rating": 0,
+      "rating_count": 0,
+      "markup_rate": 0.1,
+      "markup_type": "percentage",
+      "cuisines": [
+        "breakfast",
+        "desserts"
+      ]
+    },
+    {
+      "id": "38a7262c-1111-4a1a-9f01-000000000005",
+      "name": "Nando’s Thavhani",
+      "slug": "nandos-thavhani",
+      "description": "Flame-grilled peri-peri chicken.",
+      "logo_url": "",
+      "banner_url": "",
+      "city": "Thohoyandou",
+      "region": "Limpopo",
+      "country": "ZA",
+      "currency": "ZAR",
+      "status": "active",
+      "is_open": true,
+      "opens_at": "09:00",
+      "closes_at": "22:00",
+      "delivery_fee_cents": 1800,
+      "min_order_cents": 6000,
+      "prep_time_minutes": 30,
+      "rating": 0,
+      "rating_count": 0,
+      "markup_rate": 0.1,
+      "markup_type": "percentage",
+      "cuisines": [
+        "chicken"
+      ]
+    },
+    {
+      "id": "38a7262c-1111-4a1a-9f01-000000000006",
+      "name": "Venda Pizza Co.",
+      "slug": "venda-pizza-co",
+      "description": "Stone-baked pizza, made to order.",
+      "logo_url": "",
+      "banner_url": "",
+      "city": "Thohoyandou",
+      "region": "Limpopo",
+      "country": "ZA",
+      "currency": "ZAR",
+      "status": "active",
+      "is_open": true,
+      "opens_at": "09:00",
+      "closes_at": "22:00",
+      "delivery_fee_cents": 1200,
+      "min_order_cents": 5000,
+      "prep_time_minutes": 28,
+      "rating": 0,
+      "rating_count": 0,
+      "markup_rate": 0.1,
+      "markup_type": "percentage",
+      "cuisines": [
+        "pizza"
+      ]
+    },
+    {
+      "id": "38a7262c-1111-4a1a-9f01-000000000007",
+      "name": "Debonairs Thohoyandou",
+      "slug": "debonairs-thohoyandou",
+      "description": "Triple-decker pizzas and stuffed crusts.",
+      "logo_url": "",
+      "banner_url": "",
+      "city": "Thohoyandou",
+      "region": "Limpopo",
+      "country": "ZA",
+      "currency": "ZAR",
+      "status": "active",
+      "is_open": true,
+      "opens_at": "09:00",
+      "closes_at": "22:00",
+      "delivery_fee_cents": 1500,
+      "min_order_cents": 5500,
+      "prep_time_minutes": 25,
+      "rating": 0,
+      "rating_count": 0,
+      "markup_rate": 0.1,
+      "markup_type": "percentage",
+      "cuisines": [
+        "pizza",
+        "chicken"
+      ]
+    },
+    {
+      "id": "38a7262c-1111-4a1a-9f01-000000000008",
+      "name": "Steers Mphephu",
+      "slug": "steers-mphephu",
+      "description": "Flame-grilled beef burgers and chips.",
+      "logo_url": "",
+      "banner_url": "",
+      "city": "Thohoyandou",
+      "region": "Limpopo",
+      "country": "ZA",
+      "currency": "ZAR",
+      "status": "active",
+      "is_open": true,
+      "opens_at": "09:00",
+      "closes_at": "22:00",
+      "delivery_fee_cents": 1600,
+      "min_order_cents": 4500,
+      "prep_time_minutes": 25,
+      "rating": 0,
+      "rating_count": 0,
+      "markup_rate": 0.1,
+      "markup_type": "percentage",
+      "cuisines": [
+        "burgers",
+        "beef"
+      ]
+    },
+    {
+      "id": "38a7262c-1111-4a1a-9f01-000000000009",
+      "name": "Ocean Basket Venda",
+      "slug": "ocean-basket-venda",
+      "description": "Fish, calamari and Mediterranean plates.",
+      "logo_url": "",
+      "banner_url": "",
+      "city": "Thohoyandou",
+      "region": "Limpopo",
+      "country": "ZA",
+      "currency": "ZAR",
+      "status": "active",
+      "is_open": true,
+      "opens_at": "09:00",
+      "closes_at": "22:00",
+      "delivery_fee_cents": 2000,
+      "min_order_cents": 8000,
+      "prep_time_minutes": 35,
+      "rating": 0,
+      "rating_count": 0,
+      "markup_rate": 0.1,
+      "markup_type": "percentage",
+      "cuisines": [
+        "seafood"
+      ]
+    },
+    {
+      "id": "38a7262c-1111-4a1a-9f01-000000000010",
+      "name": "Milky Lane Thavhani",
+      "slug": "milky-lane-thavhani",
+      "description": "Waffles, sundaes and milkshakes.",
+      "logo_url": "",
+      "banner_url": "",
+      "city": "Thohoyandou",
+      "region": "Limpopo",
+      "country": "ZA",
+      "currency": "ZAR",
+      "status": "active",
+      "is_open": false,
+      "opens_at": "09:00",
+      "closes_at": "22:00",
+      "delivery_fee_cents": 1000,
+      "min_order_cents": 3000,
+      "prep_time_minutes": 15,
+      "rating": 0,
+      "rating_count": 0,
+      "markup_rate": 0.1,
+      "markup_type": "percentage",
+      "cuisines": [
+        "desserts",
+        "breakfast"
+      ]
+    }
+  ],
+  "menus": {
+    "chicking-thohoyandou": {
+      "store_id": "38a7262c-1111-4a1a-9f01-000000000001",
+      "categories": [
+        {
+          "id": "c0000001-0000-4000-8000-000000000001",
+          "store_id": "38a7262c-1111-4a1a-9f01-000000000001",
+          "name": "Burgers",
+          "sort_order": 1,
+          "is_active": true,
+          "products": [
+            {
+              "id": "p0000001-0000-4000-8000-000000000001",
+              "store_id": "38a7262c-1111-4a1a-9f01-000000000001",
+              "category_id": "c0000001-0000-4000-8000-000000000001",
+              "name": "Beef Burger",
+              "description": "Flame-grilled beef patty, lettuce, tomato and our house sauce on a toasted bun.",
+              "image_url": "",
+              "price_cents": 6500,
+              "display_price_cents": 7378,
+              "no_markup": false,
+              "is_available": true,
+              "is_featured": true,
+              "prep_time_minutes": 15,
+              "calories": 780,
+              "tags": [
+                "popular"
+              ],
+              "sort_order": 1,
+              "addon_groups": [
+                {
+                  "id": "g0000001-0000-4000-8000-000000000001",
+                  "store_id": "38a7262c-1111-4a1a-9f01-000000000001",
+                  "name": "Choose your size",
+                  "min_select": 1,
+                  "max_select": 1,
+                  "is_required": true,
+                  "sort_order": 1,
+                  "is_active": true,
+                  "options": [
+                    {
+                      "id": "a0000001-0000-4000-8000-000000000001",
+                      "addon_group_id": "g0000001-0000-4000-8000-000000000001",
+                      "name": "Regular",
+                      "price_delta_cents": 0,
+                      "is_default": true,
+                      "is_available": true,
+                      "max_quantity": 1,
+                      "sort_order": 1
+                    },
+                    {
+                      "id": "a0000001-0000-4000-8000-000000000002",
+                      "addon_group_id": "g0000001-0000-4000-8000-000000000001",
+                      "name": "Large",
+                      "price_delta_cents": 800,
+                      "is_default": false,
+                      "is_available": true,
+                      "max_quantity": 1,
+                      "sort_order": 2
+                    }
+                  ]
+                },
+                {
+                  "id": "g0000001-0000-4000-8000-000000000002",
+                  "store_id": "38a7262c-1111-4a1a-9f01-000000000001",
+                  "name": "How would you like it cooked?",
+                  "min_select": 1,
+                  "max_select": 1,
+                  "is_required": true,
+                  "sort_order": 2,
+                  "is_active": true,
+                  "options": [
+                    {
+                      "id": "a0000001-0000-4000-8000-000000000010",
+                      "addon_group_id": "g0000001-0000-4000-8000-000000000002",
+                      "name": "Medium",
+                      "price_delta_cents": 0,
+                      "is_default": false,
+                      "is_available": true,
+                      "max_quantity": 1,
+                      "sort_order": 1
+                    },
+                    {
+                      "id": "a0000001-0000-4000-8000-000000000011",
+                      "addon_group_id": "g0000001-0000-4000-8000-000000000002",
+                      "name": "Well done",
+                      "price_delta_cents": 0,
+                      "is_default": false,
+                      "is_available": true,
+                      "max_quantity": 1,
+                      "sort_order": 2
+                    }
+                  ]
+                },
+                {
+                  "id": "g0000001-0000-4000-8000-000000000003",
+                  "store_id": "38a7262c-1111-4a1a-9f01-000000000001",
+                  "name": "Extras",
+                  "description": "Make it yours.",
+                  "min_select": 0,
+                  "max_select": 3,
+                  "is_required": false,
+                  "sort_order": 3,
+                  "is_active": true,
+                  "options": [
+                    {
+                      "id": "a0000001-0000-4000-8000-000000000020",
+                      "addon_group_id": "g0000001-0000-4000-8000-000000000003",
+                      "name": "Extra chicken",
+                      "price_delta_cents": 1500,
+                      "is_default": false,
+                      "is_available": true,
+                      "max_quantity": 2,
+                      "sort_order": 1
+                    },
+                    {
+                      "id": "a0000001-0000-4000-8000-000000000021",
+                      "addon_group_id": "g0000001-0000-4000-8000-000000000003",
+                      "name": "Shito",
+                      "price_delta_cents": 200,
+                      "is_default": false,
+                      "is_available": true,
+                      "max_quantity": 1,
+                      "sort_order": 2
+                    },
+                    {
+                      "id": "a0000001-0000-4000-8000-000000000022",
+                      "addon_group_id": "g0000001-0000-4000-8000-000000000003",
+                      "name": "No pepper",
+                      "price_delta_cents": -50,
+                      "is_default": false,
+                      "is_available": true,
+                      "max_quantity": 1,
+                      "sort_order": 3
+                    },
+                    {
+                      "id": "a0000001-0000-4000-8000-000000000023",
+                      "addon_group_id": "g0000001-0000-4000-8000-000000000003",
+                      "name": "Cheese slice",
+                      "price_delta_cents": 700,
+                      "is_default": false,
+                      "is_available": false,
+                      "max_quantity": 1,
+                      "sort_order": 4
+                    },
+                    {
+                      "id": "a0000001-0000-4000-8000-000000000024",
+                      "addon_group_id": "g0000001-0000-4000-8000-000000000003",
+                      "name": "Add a drink",
+                      "price_delta_cents": 500,
+                      "is_default": false,
+                      "is_available": true,
+                      "max_quantity": 1,
+                      "sort_order": 5,
+                      "child_group_id": "g0000001-0000-4000-8000-000000000004",
+                      "child_group": {
+                        "id": "g0000001-0000-4000-8000-000000000004",
+                        "store_id": "38a7262c-1111-4a1a-9f01-000000000001",
+                        "name": "Which drink?",
+                        "min_select": 1,
+                        "max_select": 1,
+                        "is_required": true,
+                        "sort_order": 1,
+                        "is_active": true,
+                        "options": [
+                          {
+                            "id": "a0000001-0000-4000-8000-000000000030",
+                            "addon_group_id": "g0000001-0000-4000-8000-000000000004",
+                            "name": "Sobolo",
+                            "price_delta_cents": 0,
+                            "is_default": false,
+                            "is_available": true,
+                            "max_quantity": 1,
+                            "sort_order": 1
+                          },
+                          {
+                            "id": "a0000001-0000-4000-8000-000000000031",
+                            "addon_group_id": "g0000001-0000-4000-8000-000000000004",
+                            "name": "Coke",
+                            "price_delta_cents": 0,
+                            "is_default": false,
+                            "is_available": true,
+                            "max_quantity": 1,
+                            "sort_order": 2
+                          },
+                          {
+                            "id": "a0000001-0000-4000-8000-000000000032",
+                            "addon_group_id": "g0000001-0000-4000-8000-000000000004",
+                            "name": "Water",
+                            "price_delta_cents": -100,
+                            "is_default": false,
+                            "is_available": true,
+                            "max_quantity": 1,
+                            "sort_order": 3
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "g0000001-0000-4000-8000-000000000005",
+                  "store_id": "38a7262c-1111-4a1a-9f01-000000000001",
+                  "name": "Sides",
+                  "min_select": 0,
+                  "max_select": 2,
+                  "is_required": false,
+                  "sort_order": 4,
+                  "is_active": true,
+                  "options": [
+                    {
+                      "id": "a0000001-0000-4000-8000-000000000040",
+                      "addon_group_id": "g0000001-0000-4000-8000-000000000005",
+                      "name": "Chips",
+                      "price_delta_cents": 2500,
+                      "is_default": false,
+                      "is_available": true,
+                      "max_quantity": 1,
+                      "sort_order": 1
+                    },
+                    {
+                      "id": "a0000001-0000-4000-8000-000000000041",
+                      "addon_group_id": "g0000001-0000-4000-8000-000000000005",
+                      "name": "Coleslaw",
+                      "price_delta_cents": 1800,
+                      "is_default": false,
+                      "is_available": true,
+                      "max_quantity": 1,
+                      "sort_order": 2
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p0000001-0000-4000-8000-000000000002",
+              "store_id": "38a7262c-1111-4a1a-9f01-000000000001",
+              "category_id": "c0000001-0000-4000-8000-000000000001",
+              "name": "Zinger Burger",
+              "description": "Crumbed chicken fillet with a proper kick.",
+              "image_url": "",
+              "price_cents": 5900,
+              "display_price_cents": 6697,
+              "compare_at_price_cents": 8500,
+              "no_markup": false,
+              "is_available": true,
+              "is_featured": false,
+              "tags": [
+                "spicy"
+              ],
+              "sort_order": 2,
+              "addon_groups": []
+            },
+            {
+              "id": "p0000001-0000-4000-8000-000000000003",
+              "store_id": "38a7262c-1111-4a1a-9f01-000000000001",
+              "category_id": "c0000001-0000-4000-8000-000000000001",
+              "name": "Wicked Zinger Box Lrg Buddy (With Colonel Burger)",
+              "description": "The long-name test case. Two burgers, chips and a drink.",
+              "price_cents": 14000,
+              "display_price_cents": 15890,
+              "no_markup": false,
+              "is_available": false,
+              "is_featured": false,
+              "tags": [],
+              "sort_order": 3,
+              "addon_groups": []
+            }
+          ]
+        },
+        {
+          "id": "c0000001-0000-4000-8000-000000000002",
+          "store_id": "38a7262c-1111-4a1a-9f01-000000000001",
+          "name": "Box Meals",
+          "sort_order": 2,
+          "is_active": true,
+          "products": [
+            {
+              "id": "p0000001-0000-4000-8000-000000000010",
+              "store_id": "38a7262c-1111-4a1a-9f01-000000000001",
+              "category_id": "c0000001-0000-4000-8000-000000000002",
+              "name": "Dunked Boxmaster - Mega Box Buddy",
+              "description": "Boxmaster wrap, chips, side and a drink.",
+              "price_cents": 14043,
+              "display_price_cents": 15939,
+              "no_markup": false,
+              "is_available": true,
+              "is_featured": false,
+              "tags": [],
+              "sort_order": 1,
+              "addon_groups": [
+                {
+                  "id": "g0000001-0000-4000-8000-000000000010",
+                  "store_id": "38a7262c-1111-4a1a-9f01-000000000001",
+                  "name": "Pick your drink",
+                  "min_select": 1,
+                  "max_select": 1,
+                  "is_required": true,
+                  "sort_order": 1,
+                  "is_active": true,
+                  "options": [
+                    {
+                      "id": "a0000001-0000-4000-8000-000000000050",
+                      "addon_group_id": "g0000001-0000-4000-8000-000000000010",
+                      "name": "Coke 440ml",
+                      "price_delta_cents": 0,
+                      "is_default": true,
+                      "is_available": true,
+                      "max_quantity": 1,
+                      "sort_order": 1
+                    },
+                    {
+                      "id": "a0000001-0000-4000-8000-000000000051",
+                      "addon_group_id": "g0000001-0000-4000-8000-000000000010",
+                      "name": "Still water",
+                      "price_delta_cents": -300,
+                      "is_default": false,
+                      "is_available": true,
+                      "max_quantity": 1,
+                      "sort_order": 2
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p0000001-0000-4000-8000-000000000011",
+              "store_id": "38a7262c-1111-4a1a-9f01-000000000001",
+              "category_id": "c0000001-0000-4000-8000-000000000002",
+              "name": "Jalapeno Boxmaster - Mega Box Buddy",
+              "price_cents": 11136,
+              "display_price_cents": 12639,
+              "no_markup": false,
+              "is_available": true,
+              "is_featured": false,
+              "tags": [
+                "spicy"
+              ],
+              "sort_order": 2,
+              "addon_groups": []
+            }
+          ]
+        },
+        {
+          "id": "c0000001-0000-4000-8000-000000000003",
+          "store_id": "38a7262c-1111-4a1a-9f01-000000000001",
+          "name": "Drinks",
+          "sort_order": 3,
+          "is_active": true,
+          "products": []
+        }
+      ],
+      "uncategorised": [
+        {
+          "id": "p0000001-0000-4000-8000-000000000099",
+          "store_id": "38a7262c-1111-4a1a-9f01-000000000001",
+          "name": "Sachet of salt",
+          "price_cents": 250,
+          "display_price_cents": 250,
+          "no_markup": true,
+          "is_available": true,
+          "is_featured": false,
+          "tags": [],
+          "sort_order": 1,
+          "addon_groups": []
+        },
+        {
+          "id": "b1000000-1111-4a1a-9f01-0000000000c1",
+          "store_id": "38a7262c-1111-4a1a-9f01-000000000001",
+          "category_id": null,
+          "name": "Cashback",
+          "description": "Variable amount. The till types the value; the server prices it.",
+          "price_cents": 10000,
+          "display_price_cents": 10000,
+          "no_markup": true,
+          "is_available": true,
+          "is_featured": false,
+          "tags": [],
+          "sort_order": 90,
+          "addon_groups": []
+        },
+        {
+          "id": "b1000000-1111-4a1a-9f01-0000000000f1",
+          "store_id": "38a7262c-1111-4a1a-9f01-000000000001",
+          "category_id": null,
+          "name": "Flash",
+          "description": "Variable amount. The till types the value; the server prices it.",
+          "price_cents": 5000,
+          "display_price_cents": 5000,
+          "no_markup": true,
+          "is_available": true,
+          "is_featured": false,
+          "tags": [],
+          "sort_order": 90,
+          "addon_groups": []
+        }
+      ]
+    },
+    "mamas-kitchen": {
+      "store_id": "38a7262c-1111-4a1a-9f01-000000000002",
+      "categories": [
+        {
+          "id": "c0000002-0000-4000-8000-000000000001",
+          "store_id": "38a7262c-1111-4a1a-9f01-000000000002",
+          "name": "Plates",
+          "sort_order": 1,
+          "is_active": true,
+          "products": [
+            {
+              "id": "p0000002-0000-4000-8000-000000000001",
+              "store_id": "38a7262c-1111-4a1a-9f01-000000000002",
+              "category_id": "c0000002-0000-4000-8000-000000000001",
+              "name": "Pap, Vleis en Morogo",
+              "description": "Stiff pap, braaied beef and morogo. The full plate.",
+              "price_cents": 8500,
+              "display_price_cents": 9180,
+              "no_markup": false,
+              "is_available": true,
+              "is_featured": true,
+              "prep_time_minutes": 25,
+              "tags": [
+                "popular"
+              ],
+              "sort_order": 1,
+              "addon_groups": [
+                {
+                  "id": "g0000002-0000-4000-8000-000000000001",
+                  "store_id": "38a7262c-1111-4a1a-9f01-000000000002",
+                  "name": "Choose your starch",
+                  "min_select": 1,
+                  "max_select": 1,
+                  "is_required": true,
+                  "sort_order": 1,
+                  "is_active": true,
+                  "options": [
+                    {
+                      "id": "a0000002-0000-4000-8000-000000000001",
+                      "addon_group_id": "g0000002-0000-4000-8000-000000000001",
+                      "name": "Stiff pap",
+                      "price_delta_cents": 0,
+                      "is_default": true,
+                      "is_available": true,
+                      "max_quantity": 1,
+                      "sort_order": 1
+                    },
+                    {
+                      "id": "a0000002-0000-4000-8000-000000000002",
+                      "addon_group_id": "g0000002-0000-4000-8000-000000000001",
+                      "name": "Rice",
+                      "price_delta_cents": 0,
+                      "is_default": false,
+                      "is_available": true,
+                      "max_quantity": 1,
+                      "sort_order": 2
+                    },
+                    {
+                      "id": "a0000002-0000-4000-8000-000000000003",
+                      "addon_group_id": "g0000002-0000-4000-8000-000000000001",
+                      "name": "Dumpling",
+                      "price_delta_cents": 1200,
+                      "is_default": false,
+                      "is_available": true,
+                      "max_quantity": 1,
+                      "sort_order": 3
+                    }
+                  ]
+                },
+                {
+                  "id": "g0000002-0000-4000-8000-000000000002",
+                  "store_id": "38a7262c-1111-4a1a-9f01-000000000002",
+                  "name": "Add a side",
+                  "min_select": 0,
+                  "max_select": 4,
+                  "is_required": false,
+                  "sort_order": 2,
+                  "is_active": true,
+                  "options": [
+                    {
+                      "id": "a0000002-0000-4000-8000-000000000010",
+                      "addon_group_id": "g0000002-0000-4000-8000-000000000002",
+                      "name": "Extra morogo",
+                      "price_delta_cents": 1000,
+                      "is_default": false,
+                      "is_available": true,
+                      "max_quantity": 3,
+                      "sort_order": 1
+                    },
+                    {
+                      "id": "a0000002-0000-4000-8000-000000000011",
+                      "addon_group_id": "g0000002-0000-4000-8000-000000000002",
+                      "name": "Chakalaka",
+                      "price_delta_cents": 800,
+                      "is_default": false,
+                      "is_available": true,
+                      "max_quantity": 2,
+                      "sort_order": 2
+                    },
+                    {
+                      "id": "a0000002-0000-4000-8000-000000000012",
+                      "addon_group_id": "g0000002-0000-4000-8000-000000000002",
+                      "name": "No gravy",
+                      "price_delta_cents": -50,
+                      "is_default": false,
+                      "is_available": true,
+                      "max_quantity": 1,
+                      "sort_order": 3
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p0000002-0000-4000-8000-000000000002",
+              "store_id": "38a7262c-1111-4a1a-9f01-000000000002",
+              "category_id": "c0000002-0000-4000-8000-000000000001",
+              "name": "Vegetable Plate",
+              "description": "Morogo, chakalaka, butternut and pap.",
+              "price_cents": 5500,
+              "display_price_cents": 5940,
+              "no_markup": false,
+              "is_available": true,
+              "is_featured": false,
+              "tags": [
+                "vegan"
+              ],
+              "sort_order": 2,
+              "addon_groups": []
+            }
+          ]
+        },
+        {
+          "id": "c0000002-0000-4000-8000-000000000002",
+          "store_id": "38a7262c-1111-4a1a-9f01-000000000002",
+          "name": "Sweets",
+          "sort_order": 2,
+          "is_active": true,
+          "products": [
+            {
+              "id": "p0000002-0000-4000-8000-000000000010",
+              "store_id": "38a7262c-1111-4a1a-9f01-000000000002",
+              "category_id": "c0000002-0000-4000-8000-000000000002",
+              "name": "Malva Pudding",
+              "price_cents": 3200,
+              "display_price_cents": 3456,
+              "no_markup": false,
+              "is_available": true,
+              "is_featured": false,
+              "tags": [],
+              "sort_order": 1,
+              "addon_groups": []
+            }
+          ]
+        }
+      ]
+    },
+    "fish-king-venda-plaza": {
+      "store_id": "38a7262c-1111-4a1a-9f01-000000000003",
+      "categories": [
+        {
+          "id": "c0000003-0000-4000-8000-000000000001",
+          "store_id": "38a7262c-1111-4a1a-9f01-000000000003",
+          "name": "Fish & Chips",
+          "sort_order": 1,
+          "is_active": true,
+          "products": [
+            {
+              "id": "p0000003-0000-4000-8000-000000000001",
+              "store_id": "38a7262c-1111-4a1a-9f01-000000000003",
+              "category_id": "c0000003-0000-4000-8000-000000000001",
+              "name": "Hake and Chips",
+              "description": "One hake fillet, fried to order, with a portion of chips.",
+              "price_cents": 7500,
+              "display_price_cents": 7500,
+              "no_markup": true,
+              "is_available": true,
+              "is_featured": false,
+              "tags": [],
+              "sort_order": 1,
+              "addon_groups": []
+            }
+          ]
+        }
+      ]
+    },
+    "thavhani-coffee-co": {
+      "store_id": "38a7262c-1111-4a1a-9f01-000000000004",
+      "categories": [
+        {
+          "id": "c0000004-0000-4000-8000-000000000001",
+          "store_id": "38a7262c-1111-4a1a-9f01-000000000004",
+          "name": "Coffee",
+          "sort_order": 1,
+          "is_active": true,
+          "products": [
+            {
+              "id": "p0000004-0000-4000-8000-000000000001",
+              "store_id": "38a7262c-1111-4a1a-9f01-000000000004",
+              "category_id": "c0000004-0000-4000-8000-000000000001",
+              "name": "Flat White",
+              "price_cents": 3500,
+              "display_price_cents": 3850,
+              "no_markup": false,
+              "is_available": true,
+              "is_featured": false,
+              "tags": [],
+              "sort_order": 1,
+              "addon_groups": [
+                {
+                  "id": "g0000004-0000-4000-8000-000000000001",
+                  "store_id": "38a7262c-1111-4a1a-9f01-000000000004",
+                  "name": "Milk",
+                  "min_select": 1,
+                  "max_select": 1,
+                  "is_required": true,
+                  "sort_order": 1,
+                  "is_active": true,
+                  "options": [
+                    {
+                      "id": "a0000004-0000-4000-8000-000000000001",
+                      "addon_group_id": "g0000004-0000-4000-8000-000000000001",
+                      "name": "Full cream",
+                      "price_delta_cents": 0,
+                      "is_default": true,
+                      "is_available": true,
+                      "max_quantity": 1,
+                      "sort_order": 1
+                    },
+                    {
+                      "id": "a0000004-0000-4000-8000-000000000002",
+                      "addon_group_id": "g0000004-0000-4000-8000-000000000001",
+                      "name": "Oat",
+                      "price_delta_cents": 600,
+                      "is_default": false,
+                      "is_available": true,
+                      "max_quantity": 1,
+                      "sort_order": 2
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "p0000004-0000-4000-8000-000000000002",
+              "store_id": "38a7262c-1111-4a1a-9f01-000000000004",
+              "category_id": "c0000004-0000-4000-8000-000000000001",
+              "name": "Signature Cold Brew Flight",
+              "description": "Three 200ml pours. The price-width test case.",
+              "price_cents": 27263,
+              "display_price_cents": 29990,
+              "no_markup": false,
+              "is_available": true,
+              "is_featured": true,
+              "tags": [
+                "popular"
+              ],
+              "sort_order": 2,
+              "addon_groups": []
+            }
+          ]
+        }
+      ]
+    },
+    "nandos-thavhani": {
+      "store_id": "38a7262c-1111-4a1a-9f01-000000000005",
+      "categories": [
+        {
+          "id": "c0000005-0000-4000-8000-000000000001",
+          "store_id": "38a7262c-1111-4a1a-9f01-000000000005",
+          "name": "Popular",
+          "sort_order": 1,
+          "is_active": true,
+          "products": [
+            {
+              "id": "p0000005-0000-4000-8000-000000000001",
+              "store_id": "38a7262c-1111-4a1a-9f01-000000000005",
+              "category_id": "c0000005-0000-4000-8000-000000000001",
+              "name": "Nando’s Signature Plate",
+              "description": "Flame-grilled peri-peri chicken.",
+              "price_cents": 7900,
+              "display_price_cents": 8690,
+              "no_markup": false,
+              "is_available": true,
+              "is_featured": false,
+              "tags": [],
+              "sort_order": 1,
+              "addon_groups": []
+            }
+          ]
+        }
+      ]
+    },
+    "venda-pizza-co": {
+      "store_id": "38a7262c-1111-4a1a-9f01-000000000006",
+      "categories": [
+        {
+          "id": "c0000006-0000-4000-8000-000000000001",
+          "store_id": "38a7262c-1111-4a1a-9f01-000000000006",
+          "name": "Popular",
+          "sort_order": 1,
+          "is_active": true,
+          "products": [
+            {
+              "id": "p0000006-0000-4000-8000-000000000001",
+              "store_id": "38a7262c-1111-4a1a-9f01-000000000006",
+              "category_id": "c0000006-0000-4000-8000-000000000001",
+              "name": "Venda Signature Plate",
+              "description": "Stone-baked pizza, made to order.",
+              "price_cents": 7900,
+              "display_price_cents": 8690,
+              "no_markup": false,
+              "is_available": true,
+              "is_featured": false,
+              "tags": [],
+              "sort_order": 1,
+              "addon_groups": []
+            }
+          ]
+        }
+      ]
+    },
+    "debonairs-thohoyandou": {
+      "store_id": "38a7262c-1111-4a1a-9f01-000000000007",
+      "categories": [
+        {
+          "id": "c0000007-0000-4000-8000-000000000001",
+          "store_id": "38a7262c-1111-4a1a-9f01-000000000007",
+          "name": "Popular",
+          "sort_order": 1,
+          "is_active": true,
+          "products": [
+            {
+              "id": "p0000007-0000-4000-8000-000000000001",
+              "store_id": "38a7262c-1111-4a1a-9f01-000000000007",
+              "category_id": "c0000007-0000-4000-8000-000000000001",
+              "name": "Debonairs Signature Plate",
+              "description": "Triple-decker pizzas and stuffed crusts.",
+              "price_cents": 7900,
+              "display_price_cents": 8690,
+              "no_markup": false,
+              "is_available": true,
+              "is_featured": false,
+              "tags": [],
+              "sort_order": 1,
+              "addon_groups": []
+            }
+          ]
+        }
+      ]
+    },
+    "steers-mphephu": {
+      "store_id": "38a7262c-1111-4a1a-9f01-000000000008",
+      "categories": [
+        {
+          "id": "c0000008-0000-4000-8000-000000000001",
+          "store_id": "38a7262c-1111-4a1a-9f01-000000000008",
+          "name": "Popular",
+          "sort_order": 1,
+          "is_active": true,
+          "products": [
+            {
+              "id": "p0000008-0000-4000-8000-000000000001",
+              "store_id": "38a7262c-1111-4a1a-9f01-000000000008",
+              "category_id": "c0000008-0000-4000-8000-000000000001",
+              "name": "Steers Signature Plate",
+              "description": "Flame-grilled beef burgers and chips.",
+              "price_cents": 7900,
+              "display_price_cents": 8690,
+              "no_markup": false,
+              "is_available": true,
+              "is_featured": false,
+              "tags": [],
+              "sort_order": 1,
+              "addon_groups": []
+            }
+          ]
+        }
+      ]
+    },
+    "ocean-basket-venda": {
+      "store_id": "38a7262c-1111-4a1a-9f01-000000000009",
+      "categories": [
+        {
+          "id": "c0000009-0000-4000-8000-000000000001",
+          "store_id": "38a7262c-1111-4a1a-9f01-000000000009",
+          "name": "Popular",
+          "sort_order": 1,
+          "is_active": true,
+          "products": [
+            {
+              "id": "p0000009-0000-4000-8000-000000000001",
+              "store_id": "38a7262c-1111-4a1a-9f01-000000000009",
+              "category_id": "c0000009-0000-4000-8000-000000000001",
+              "name": "Ocean Signature Plate",
+              "description": "Fish, calamari and Mediterranean plates.",
+              "price_cents": 7900,
+              "display_price_cents": 8690,
+              "no_markup": false,
+              "is_available": true,
+              "is_featured": false,
+              "tags": [],
+              "sort_order": 1,
+              "addon_groups": []
+            }
+          ]
+        }
+      ]
+    },
+    "milky-lane-thavhani": {
+      "store_id": "38a7262c-1111-4a1a-9f01-000000000010",
+      "categories": [
+        {
+          "id": "c0000010-0000-4000-8000-000000000001",
+          "store_id": "38a7262c-1111-4a1a-9f01-000000000010",
+          "name": "Popular",
+          "sort_order": 1,
+          "is_active": true,
+          "products": [
+            {
+              "id": "p0000010-0000-4000-8000-000000000001",
+              "store_id": "38a7262c-1111-4a1a-9f01-000000000010",
+              "category_id": "c0000010-0000-4000-8000-000000000001",
+              "name": "Milky Signature Plate",
+              "description": "Waffles, sundaes and milkshakes.",
+              "price_cents": 7900,
+              "display_price_cents": 8690,
+              "no_markup": false,
+              "is_available": true,
+              "is_featured": false,
+              "tags": [],
+              "sort_order": 1,
+              "addon_groups": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

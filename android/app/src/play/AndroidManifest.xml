@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Play builds (UPSKALE_STORE=play, see build.gradle.kts): Play
+     updates the app itself, and its policy forbids an app installing its own
+     updates, so the self-updater's permissions and receivers come out here.
+     The Dart side is off too (the UPSKALE_STORE=play dart define). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" tools:node="remove"/>
+    <uses-permission android:name="android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION" tools:node="remove"/>
+    <application>
+        <receiver android:name="za.co.onln.onln_core.InstallStatusReceiver" tools:node="remove"/>
+        <receiver android:name="za.co.onln.onln_core.UpdatedReceiver" tools:node="remove"/>
+        <receiver android:name="za.co.onln.onln_core.UpdateAdminReceiver" tools:node="remove"/>
+    </application>
+</manifest>

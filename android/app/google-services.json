@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "650039119766",
+    "project_id": "tiptapdelivery-599ac",
+    "storage_bucket": "tiptapdelivery-599ac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:650039119766:android:c314144cddc2d1a36f17b7",
+        "android_client_info": {
+          "package_name": "za.co.onln.core"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "650039119766-do3jqdsiorqkteoq5ofg7q0hg5dim0ls.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBf220mg_ayuY0dFfLpj2Nzfh3xxJGC_j4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "650039119766-do3jqdsiorqkteoq5ofg7q0hg5dim0ls.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "650039119766-c4ij3tlobf165o5n32qq7du0ldmcfcas.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "za.co.tiptap.delivery"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:650039119766:android:f027f9f8ce1c086f6f17b7",
+        "android_client_info": {
+          "package_name": "za.co.tiptap.delivery"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "650039119766-6psd0p2jaoiaple5ifni4a8i4fn0d49a.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "za.co.tiptap.delivery",
+            "certificate_hash": "be865b6dcb98500ceac408ac6cb4a8b6b63ac812"
+          }
+        },
+        {
+          "client_id": "650039119766-do3jqdsiorqkteoq5ofg7q0hg5dim0ls.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBf220mg_ayuY0dFfLpj2Nzfh3xxJGC_j4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "650039119766-do3jqdsiorqkteoq5ofg7q0hg5dim0ls.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "650039119766-c4ij3tlobf165o5n32qq7du0ldmcfcas.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "za.co.tiptap.delivery"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

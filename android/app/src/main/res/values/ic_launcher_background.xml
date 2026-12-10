@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The ink (the color-ink token in upskaleapp/src/styles/tokens.css), behind the adaptive icon's mark. -->
+<resources>
+  <color name="ic_launcher_background">#2B2D31</color>
+</resources>

@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://upskalelabs.dev/schemas/brand-kit-1.json",
+  "title": "Brand kit",
+  "description": "A business's own Manager, Kitchen, Coordinator and Driver apps: names, package names, colour and update channel. Data only: tool/brand/apply.mjs, the control plane and the console all check it against this, and nothing in it is run. The icon is a separate 1024x1024 PNG. Signing keys, google-services.json and the Maps key are never part of it.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "brand", "apps", "colors", "updates"],
+  "properties": {
+    "version": { "const": 1 },
+    "brand": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name"],
+      "properties": {
+        "name": { "type": "string", "pattern": "^[A-Za-z0-9 &'.-]{1,30}$" }
+      }
+    },
+    "apps": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["manager", "kitchen", "coordinator", "driver"],
+      "properties": {
+        "manager": { "$ref": "#/$defs/app" },
+        "kitchen": { "$ref": "#/$defs/app" },
+        "coordinator": { "$ref": "#/$defs/app" },
+        "driver": { "$ref": "#/$defs/app" }
+      }
+    },
+    "colors": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["primary"],
+      "properties": {
+        "primary": { "$ref": "#/$defs/hex" },
+        "iconBackground": { "$ref": "#/$defs/hex" }
+      }
+    },
+    "updates": {
+      "oneOf": [
+        { "const": "play" },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["github"],
+          "properties": {
+            "github": { "type": "string", "pattern": "^[A-Za-z0-9-]{1,39}/[A-Za-z0-9._-]{1,100}$" }
+          }
+        }
+      ]
+    }
+  },
+  "$defs": {
+    "hex": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+    "app": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["enabled", "name", "applicationId"],
+      "properties": {
+        "enabled": { "type": "boolean" },
+        "name": { "type": "string", "pattern": "^[A-Za-z0-9 &'.-]{1,30}$" },
+        "applicationId": {
+          "type": "string",
+          "maxLength": 100,
+          "pattern": "^[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)+$",
+          "not": { "pattern": "^za\\.co\\.onln(\\.|$)" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,116 @@
+name: upskale_manager
+description: "Upskale Manager: the till, kitchen board, orders, deliveries and stock for a business on Upskale Labs."
+publish_to: 'none'
+version: 1.0.2+3
+
+environment:
+  sdk: ^3.13.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  dio: ^5.11.0
+  flutter_riverpod: ^2.6.1
+  intl: ^0.20.3
+  shared_preferences: ^2.5.5
+  cached_network_image: ^4.0.0
+  # The offline mutation queue. A till that loses its network mid-sale must
+  # still have the sale after a crash or a reboot, so the queue is a real
+  # database rather than a serialised list in shared_preferences.
+  sqflite: ^2.4.3
+  path: ^1.9.1
+  # Client-generated ids for queued mutations. The server dedupes on them,
+  # which is the only thing that makes replay-on-timeout safe.
+  uuid: ^4.6.0
+  firebase_core: ^4.14.0
+  # "Continue with Google" in the driver app: Google vouches for the person,
+  # and the business's server issues the session (POST /auth/google).
+  google_sign_in: ^7.2.0
+  # Bluetooth on Android 12+ needs BLUETOOTH_SCAN and BLUETOOTH_CONNECT
+  # requested at runtime, and below it ACCESS_FINE_LOCATION instead.
+  #
+  # HELD AT 12.x DELIBERATELY. 13.x pulls permission_handler_android 14, which
+  # declares compileSdk 37 — and since AGP takes the highest compileSdk across
+  # every module, one plugin drags the whole build to a platform that is not
+  # installed. The SDK manager makes that worse rather than better: it happily
+  # installs a package it calls "Android SDK Platform 37.0" into
+  # `platforms/android-37.0`, while AGP goes looking for `android-37`, so the
+  # build fails AFTER a successful download with "Failed to find target with
+  # hash string 'android-37'". 12.x compiles against 35 and needs none of it.
+  permission_handler: ^12.0.0
+  # Receipts. esc_pos_utils_plus builds the ESC/POS byte stream;
+  # print_bluetooth_thermal finds paired printers and writes to one.
+  esc_pos_utils_plus: ^2.0.4
+  print_bluetooth_thermal: ^1.2.4
+  # Already pulled in transitively by esc_pos_utils_plus; pinned directly
+  # since receipt_printer.dart now decodes a logo with it.
+  image: ^4.9.2
+  audioplayers: ^6.8.1
+  # Push. firebase_messaging delivers; flutter_local_notifications DRAWS the
+  # ones that arrive while the app is open, which FCM deliberately does not do
+  # for you — without it a driver watching the app hears nothing at all.
+  firebase_messaging: ^16.6.0
+  flutter_local_notifications: ^18.0.1
+  # Where the driver is, and getting them to the door. geolocator reports the
+  # position while a job is carried; url_launcher hands the address to whatever
+  # navigation app is on the phone rather than drawing a worse one here.
+  # The in-app delivery map. The driver's position and the drop-off on one
+  # screen, rather than handing the address to another app - see navigation.dart.
+  google_maps_flutter: ^2.9.0
+  geolocator: ^13.0.2
+  # Turning a dropped pin into a street, a suburb and a postal code. Same
+  # version the customer app uses for its delivery-address picker, so the two
+  # resolve identically - a shop and the customer ordering from it should not
+  # disagree about what the suburb is called.
+  geocoding: ^5.0.0
+  url_launcher: ^6.3.1
+  mobile_scanner: ^7.4.1
+  app_links: ^7.2.1
+  flutter_secure_storage: ^11.2.0
+  crypto: ^3.0.7
+  firebase_crashlytics: ^5.4.1
+  webview_flutter: ^4.14.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  sqflite_common_ffi: ^2.4.2+1
+
+flutter:
+  # A plain `flutter run` builds Upskale Manager; `--flavor kitchen`,
+  # `coordinator` or `driver` builds that app instead. See
+  # lib/core/edition.dart.
+  default-flavor: manager
+  uses-material-design: true
+  assets:
+    - assets/icons/
+    - assets/fixtures/
+    # The two full-bleed photographs behind the configuration and sign-in
+    # screens, carried over from the reference app.
+    - assets/configuration.png
+    - assets/cashier.png
+
+    # The incoming-order chime. Generated rather than licensed, and bundled
+    # rather than played through the system ringtone: the one plugin that does
+    # the latter compiles against an Android SDK its own dependencies have
+    # outgrown, and a till is the wrong place for a build workaround around an
+    # unmaintained package.
+    - assets/sounds/
+
+  # **Bundled, not fetched.** The Upskale Labs families, carried in the binary
+  # rather than pulled from Google Fonts at runtime: this app runs a till that
+  # has to keep selling when the network drops, and a typeface that arrives
+  # over HTTP is a typeface that is missing on exactly the shift that matters.
+  #
+  # All three are variable fonts, so one file covers every weight the app uses.
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter.ttf
+    - family: Plus Jakarta Sans
+      fonts:
+        - asset: assets/fonts/PlusJakartaSans.ttf
+    - family: JetBrains Mono
+      fonts:
+        - asset: assets/fonts/JetBrainsMono.ttf
